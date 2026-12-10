@@ -1,0 +1,677 @@
+{
+ "bia": [
+  {
+   "id": "BP-01",
+   "name": "Merchant payment acceptance",
+   "owner": "Ieva Petrauskaitė",
+   "systems": "SYS-01, SYS-02, SYS-20",
+   "suppliers": "AWS, Cloudflare",
+   "peak": "Weekdays 09:00 to 18:00 CET; month-end",
+   "impact": [
+    2,
+    3,
+    4,
+    5,
+    5,
+    5
+   ],
+   "mtpd": 8,
+   "crit": "Critical",
+   "rto": 4,
+   "rpo": 5
+  },
+  {
+   "id": "BP-02",
+   "name": "Payouts and settlement",
+   "owner": "Vaida Kairytė",
+   "systems": "SYS-02, SYS-23",
+   "suppliers": "AWS, Vaskora Bank",
+   "peak": "Daily payout cut-off at 15:00",
+   "impact": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    5
+   ],
+   "mtpd": 24,
+   "crit": "Critical",
+   "rto": 8,
+   "rpo": 5
+  },
+  {
+   "id": "BP-03",
+   "name": "Business account operations",
+   "owner": "Ieva Petrauskaitė",
+   "systems": "SYS-03, SYS-02, SYS-05",
+   "suppliers": "AWS",
+   "peak": "Weekdays; payroll dates",
+   "impact": [
+    2,
+    3,
+    4,
+    4,
+    5,
+    5
+   ],
+   "mtpd": 8,
+   "crit": "Critical",
+   "rto": 4,
+   "rpo": 5
+  },
+  {
+   "id": "BP-04",
+   "name": "Card program operations",
+   "owner": "Ieva Petrauskaitė",
+   "systems": "SYS-04, SYS-20",
+   "suppliers": "AWS, Tessarin",
+   "peak": "Evenings and weekends",
+   "impact": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    5
+   ],
+   "mtpd": 24,
+   "crit": "Critical",
+   "rto": 8,
+   "rpo": 15
+  },
+  {
+   "id": "BP-05",
+   "name": "Safeguarding and treasury",
+   "owner": "Indrė Sabaliauskaitė",
+   "systems": "SYS-02, SYS-23",
+   "suppliers": "Vaskora Bank, AWS",
+   "peak": "Daily reconciliation by 11:00",
+   "impact": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    5
+   ],
+   "mtpd": 24,
+   "crit": "Critical",
+   "rto": 8,
+   "rpo": 5
+  },
+  {
+   "id": "BP-06",
+   "name": "Merchant onboarding and KYC",
+   "owner": "Eglė Norvilaitė",
+   "systems": "SYS-18, SYS-06, SYS-09",
+   "suppliers": "Kyrovia, AWS",
+   "peak": "None",
+   "impact": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mtpd": 72,
+   "crit": "High",
+   "rto": 24,
+   "rpo": 60
+  },
+  {
+   "id": "BP-07",
+   "name": "AML transaction monitoring",
+   "owner": "Eglė Norvilaitė",
+   "systems": "SYS-18, SYS-02",
+   "suppliers": "Kyrovia",
+   "peak": "Continuous",
+   "impact": [
+    1,
+    2,
+    3,
+    3,
+    4,
+    5
+   ],
+   "mtpd": 72,
+   "crit": "High",
+   "rto": 24,
+   "rpo": 60
+  },
+  {
+   "id": "BP-08",
+   "name": "Customer support",
+   "owner": "Mantas Žukas",
+   "systems": "SYS-19, SYS-06",
+   "suppliers": "Helvora, Zendesk",
+   "peak": "Weekdays 08:00 to 20:00",
+   "impact": [
+    1,
+    2,
+    2,
+    3,
+    4,
+    4
+   ],
+   "mtpd": 72,
+   "crit": "High",
+   "rto": 24,
+   "rpo": 1440
+  },
+  {
+   "id": "BP-09",
+   "name": "Software delivery and change",
+   "owner": "Tural Mammadli",
+   "systems": "SYS-11, SYS-12, SYS-07",
+   "suppliers": "GitHub, AWS",
+   "peak": "Release days",
+   "impact": [
+    1,
+    1,
+    1,
+    2,
+    3,
+    4
+   ],
+   "mtpd": 168,
+   "crit": "High",
+   "rto": 72,
+   "rpo": 60
+  },
+  {
+   "id": "BP-10",
+   "name": "Platform operations",
+   "owner": "Rashad Guliyev",
+   "systems": "SYS-07, SYS-08, SYS-21, SYS-22",
+   "suppliers": "AWS, PagerDuty",
+   "peak": "Continuous",
+   "impact": [
+    2,
+    3,
+    4,
+    5,
+    5,
+    5
+   ],
+   "mtpd": 8,
+   "crit": "Critical",
+   "rto": 4,
+   "rpo": 5
+  },
+  {
+   "id": "BP-11",
+   "name": "Identity and joiner-mover-leaver",
+   "owner": "Farid Ismayilov",
+   "systems": "SYS-13, SYS-14, SYS-17",
+   "suppliers": "Okta, Jamf, Personio",
+   "peak": "Mondays, for joiners",
+   "impact": [
+    1,
+    2,
+    3,
+    3,
+    4,
+    5
+   ],
+   "mtpd": 72,
+   "crit": "High",
+   "rto": 8,
+   "rpo": 1440
+  },
+  {
+   "id": "BP-12",
+   "name": "Regulatory reporting",
+   "owner": "Eglė Norvilaitė",
+   "systems": "SYS-16, SYS-24",
+   "suppliers": "Atlassian, Google Workspace",
+   "peak": "Reporting deadlines",
+   "impact": [
+    1,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "mtpd": 72,
+   "crit": "High",
+   "rto": 24,
+   "rpo": 1440
+  }
+ ],
+ "capability": [
+  {
+   "id": "BP-01",
+   "name": "Merchant payment acceptance",
+   "rto": 4,
+   "hours": [
+    0.25,
+    3,
+    20,
+    1,
+    1,
+    2
+   ],
+   "result": [
+    "Meets",
+    "Meets",
+    "Gap",
+    "Meets",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 1
+  },
+  {
+   "id": "BP-02",
+   "name": "Payouts and settlement",
+   "rto": 8,
+   "hours": [
+    0.25,
+    3,
+    20,
+    48,
+    1,
+    2
+   ],
+   "result": [
+    "Meets",
+    "Meets",
+    "Gap",
+    "Gap",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 2
+  },
+  {
+   "id": "BP-03",
+   "name": "Business account operations",
+   "rto": 4,
+   "hours": [
+    0.25,
+    3,
+    20,
+    "-",
+    1,
+    2
+   ],
+   "result": [
+    "Meets",
+    "Meets",
+    "Gap",
+    "-",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 1
+  },
+  {
+   "id": "BP-04",
+   "name": "Card program operations",
+   "rto": 8,
+   "hours": [
+    0.25,
+    3,
+    20,
+    96,
+    1,
+    2
+   ],
+   "result": [
+    "Meets",
+    "Meets",
+    "Gap",
+    "Gap",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 2
+  },
+  {
+   "id": "BP-05",
+   "name": "Safeguarding and treasury",
+   "rto": 8,
+   "hours": [
+    0.25,
+    3,
+    20,
+    48,
+    1,
+    2
+   ],
+   "result": [
+    "Meets",
+    "Meets",
+    "Gap",
+    "Gap",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 2
+  },
+  {
+   "id": "BP-06",
+   "name": "Merchant onboarding and KYC",
+   "rto": 24,
+   "hours": [
+    0.25,
+    4,
+    20,
+    24,
+    1,
+    2
+   ],
+   "result": [
+    "Meets",
+    "Meets",
+    "Meets",
+    "Meets",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 0
+  },
+  {
+   "id": "BP-07",
+   "name": "AML transaction monitoring",
+   "rto": 24,
+   "hours": [
+    0.25,
+    4,
+    20,
+    8,
+    1,
+    2
+   ],
+   "result": [
+    "Meets",
+    "Meets",
+    "Meets",
+    "Meets",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 0
+  },
+  {
+   "id": "BP-08",
+   "name": "Customer support",
+   "rto": 24,
+   "hours": [
+    "-",
+    "-",
+    "-",
+    4,
+    1,
+    2
+   ],
+   "result": [
+    "-",
+    "-",
+    "-",
+    "Meets",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 0
+  },
+  {
+   "id": "BP-09",
+   "name": "Software delivery and change",
+   "rto": 72,
+   "hours": [
+    "-",
+    4,
+    "-",
+    24,
+    1,
+    2
+   ],
+   "result": [
+    "-",
+    "Meets",
+    "-",
+    "Meets",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 0
+  },
+  {
+   "id": "BP-10",
+   "name": "Platform operations",
+   "rto": 4,
+   "hours": [
+    0.25,
+    3,
+    20,
+    "-",
+    1,
+    2
+   ],
+   "result": [
+    "Meets",
+    "Meets",
+    "Gap",
+    "-",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 1
+  },
+  {
+   "id": "BP-11",
+   "name": "Identity and joiner-mover-leaver",
+   "rto": 8,
+   "hours": [
+    "-",
+    "-",
+    "-",
+    2,
+    1,
+    2
+   ],
+   "result": [
+    "-",
+    "-",
+    "-",
+    "Meets",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 0
+  },
+  {
+   "id": "BP-12",
+   "name": "Regulatory reporting",
+   "rto": 24,
+   "hours": [
+    "-",
+    8,
+    "-",
+    "-",
+    1,
+    2
+   ],
+   "result": [
+    "-",
+    "Meets",
+    "-",
+    "-",
+    "Meets",
+    "Meets"
+   ],
+   "gaps": 0
+  }
+ ],
+ "notifications": [
+  {
+   "id": "N-01",
+   "what": "Personal data breach",
+   "to": "State Data Protection Inspectorate",
+   "trigger": "A breach of personal data, unless it is unlikely to result in a risk to individuals",
+   "deadline": "Without undue delay and, where feasible, within 72 hours of becoming aware. A later notice must give reasons. Information can follow in phases.",
+   "owner": "Karolis Vaitkus",
+   "basis": "GDPR Article 33",
+   "verification": "Verified: EDPB Guidelines 9/2022. Name and channel of the authority: [verify against official source]",
+   "status": "Part verified"
+  },
+  {
+   "id": "N-02",
+   "what": "Personal data breach: individuals",
+   "to": "Affected individuals",
+   "trigger": "A breach likely to result in a high risk to them",
+   "deadline": "Without undue delay",
+   "owner": "Karolis Vaitkus",
+   "basis": "GDPR Article 34",
+   "verification": "Verified: EDPB Guidelines 9/2022",
+   "status": "Verified"
+  },
+  {
+   "id": "N-03",
+   "what": "Major ICT-related incident: initial notification",
+   "to": "Bank of Lithuania",
+   "trigger": "An ICT-related incident classified as major",
+   "deadline": "Within 4 hours of classifying the incident as major, and no later than 24 hours after becoming aware of it",
+   "owner": "Eglė Norvilaitė",
+   "basis": "DORA Article 19; Delegated Regulation (EU) 2025/301",
+   "verification": "Verified: Delegated Regulation (EU) 2025/301. Reporting channel: [verify against official source]",
+   "status": "Part verified"
+  },
+  {
+   "id": "N-04",
+   "what": "Major ICT-related incident: intermediate report",
+   "to": "Bank of Lithuania",
+   "trigger": "After the initial notification",
+   "deadline": "Within 72 hours of submitting the initial notification. Updated without undue delay, and when normal activities have recovered",
+   "owner": "Eglė Norvilaitė",
+   "basis": "Delegated Regulation (EU) 2025/301",
+   "verification": "Verified: Delegated Regulation (EU) 2025/301",
+   "status": "Verified"
+  },
+  {
+   "id": "N-05",
+   "what": "Major ICT-related incident: final report",
+   "to": "Bank of Lithuania",
+   "trigger": "After the intermediate report",
+   "deadline": "Within one month of the latest intermediate report",
+   "owner": "Eglė Norvilaitė",
+   "basis": "Delegated Regulation (EU) 2025/301",
+   "verification": "Verified: Delegated Regulation (EU) 2025/301",
+   "status": "Verified"
+  },
+  {
+   "id": "N-06",
+   "what": "Classification as major",
+   "to": "Internal decision",
+   "trigger": "Any Severity 1 or 2 incident",
+   "deadline": "As soon as the facts allow, because the 4-hour clock starts at classification",
+   "owner": "Eglė Norvilaitė",
+   "basis": "DORA Article 18 and its classification criteria",
+   "verification": "Thresholds and criteria: [verify against official source]",
+   "status": "To verify"
+  },
+  {
+   "id": "N-07",
+   "what": "Suspected compromise of card data",
+   "to": "Tessarin, and card schemes through Tessarin",
+   "trigger": "Card numbers or card transactions may be exposed",
+   "deadline": "Immediately to Tessarin. Scheme deadlines apply through the processor",
+   "owner": "Emin Hasanov",
+   "basis": "Tessarin contract; card scheme rules; PCI DSS requirement 12.10",
+   "verification": "[verify against the Tessarin contract and card scheme rules]",
+   "status": "To verify"
+  },
+  {
+   "id": "N-08",
+   "what": "Customer notification under contract",
+   "to": "Enterprise merchants",
+   "trigger": "An incident affecting their data or service",
+   "deadline": "As each contract states",
+   "owner": "Sofia Lindqvist",
+   "basis": "Merchant contracts",
+   "verification": "[verify against each contract]",
+   "status": "To verify"
+  },
+  {
+   "id": "N-09",
+   "what": "Bank notification",
+   "to": "Vaskora Bank",
+   "trigger": "The bank connection or safeguarding data may be affected",
+   "deadline": "Immediately, by the escalation contact",
+   "owner": "Indrė Sabaliauskaitė",
+   "basis": "Bank agreement",
+   "verification": "[verify against the bank agreement]",
+   "status": "To verify"
+  },
+  {
+   "id": "N-10",
+   "what": "Insurance notification",
+   "to": "Cyber insurer",
+   "trigger": "Any incident that may lead to a claim",
+   "deadline": "As the policy states",
+   "owner": "Marius Stankus",
+   "basis": "Insurance policy",
+   "verification": "[verify against the policy]",
+   "status": "To verify"
+  },
+  {
+   "id": "N-11",
+   "what": "Report to law enforcement",
+   "to": "Police",
+   "trigger": "A criminal attack, including extortion",
+   "deadline": "Decision of the CEO, on legal advice",
+   "owner": "Paulius Grigas",
+   "basis": "Voluntary",
+   "verification": "Not a fixed deadline",
+   "status": "Not fixed"
+  }
+ ],
+ "evaluation": [
+  {
+   "id": "EO-1",
+   "objective": "Detect and escalate within 15 minutes",
+   "score": 4,
+   "result": "Met",
+   "comment": "The report channel and severity matrix were used without prompting."
+  },
+  {
+   "id": "EO-2",
+   "objective": "Roles and decision rights are clear",
+   "score": 2,
+   "result": "Partly met",
+   "comment": "The incident lead was named quickly, but nobody knew who could suspend the bank connection."
+  },
+  {
+   "id": "EO-3",
+   "objective": "Containment decisions are made on incomplete information",
+   "score": 3,
+   "result": "Largely met",
+   "comment": "The legacy account was isolated promptly. The bank connection decision took 12 minutes."
+  },
+  {
+   "id": "EO-4",
+   "objective": "Regulatory clocks are identified and owned",
+   "score": 2,
+   "result": "Partly met",
+   "comment": "Compliance and the DPO joined an hour in. The time of awareness was reconstructed, not recorded."
+  },
+  {
+   "id": "EO-5",
+   "objective": "Internal and external communication is coordinated",
+   "score": 2,
+   "result": "Partly met",
+   "comment": "No prepared statements. The CEO drafted one from scratch in 25 minutes."
+  },
+  {
+   "id": "EO-6",
+   "objective": "Recovery follows backups and the recovery order",
+   "score": 3,
+   "result": "Largely met",
+   "comment": "The team trusted the backups and chose the ledger first. Verification steps were unclear."
+  }
+ ]
+}
