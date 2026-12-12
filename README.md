@@ -15,7 +15,7 @@ I am a final-year Information Security student in Baku with GRC and red-team int
 
 ## The client
 
-[Orvanta Payments UAB](00-company-profile/README.md) is a fictional EU payment institution: 120 people, headquarters in Vilnius, engineering hub in Baku, EUR 3.2 billion in annual payment volume. Enterprise merchants require ISO/IEC 27001:2022 certification by November 2027, and DORA, GDPR and PCI DSS all shape the work.
+[Orvanta Payments UAB](00-company-profile/README.md) is a fictional EU payment institution: 120 people, headquarters in Vilnius, engineering hub in Baku, EUR 3.2 billion in annual payment volume. Enterprise merchants require ISO/IEC 27001:2022 certification by November 2027, and GDPR and PCI DSS also shape the work.
 
 ## Projects
 
@@ -27,7 +27,7 @@ I am a final-year Information Security student in Baku with GRC and red-team int
 | <a href="03-isms-documentation/README.md"><img src="03-isms-documentation/cover.png" width="170" alt="ISMS Documentation cover"></a> | **[3. ISMS Documentation Suite](03-isms-documentation/README.md)** | ISMS manual, 12 policies and 2 procedures: 156 numbered requirements mapped to all 93 Annex A controls | Complete |
 | <a href="04-statement-of-applicability/README.md"><img src="04-statement-of-applicability/cover.png" width="170" alt="Statement of Applicability cover"></a> | **[4. Statement of Applicability](04-statement-of-applicability/README.md)** | All 93 Annex A controls with applicability, status, owner, evidence and links to risks and policy requirements | Complete |
 | <a href="05-internal-audit-management-review/README.md"><img src="05-internal-audit-management-review/cover.png" width="170" alt="Internal Audit cover"></a> | **[5. Internal Audit and Management Review](05-internal-audit-management-review/README.md)** | Three-year audit programme, 46-question audit with graded findings, root cause analysis, KPI dashboard and management review | Complete |
-| <a href="06-third-party-risk/README.md"><img src="06-third-party-risk/cover.png" width="170" alt="Third-Party Risk cover"></a> | **[6. Third-Party Risk Management](06-third-party-risk/README.md)** | 20 suppliers tiered, an original 60-question due diligence set, three scored assessments with remediation, and a DORA register view | Complete |
+| <a href="06-third-party-risk/README.md"><img src="06-third-party-risk/cover.png" width="170" alt="Third-Party Risk cover"></a> | **[6. Third-Party Risk Management](06-third-party-risk/README.md)** | 20 suppliers tiered, an original 60-question due diligence set, three scored assessments with remediation, and a register of ICT suppliers | Complete |
 | <a href="07-business-continuity-incident-response/README.md"><img src="07-business-continuity-incident-response/cover.png" width="170" alt="Continuity and Incident Response cover"></a> | **[7. Business Continuity and Incident Response](07-business-continuity-incident-response/README.md)** | Impact analysis, continuity plan, two attack playbooks, verified notification matrix, and a scored tabletop exercise with after-action report | Complete |
 | <a href="08-unified-control-framework/README.md"><img src="08-unified-control-framework/cover.png" width="170" alt="Unified Control Framework cover"></a> | **[8. Unified Control Framework](08-unified-control-framework/README.md)** | 102 controls mapped to six frameworks, with coverage and gap analysis, an evidence plan and a Python coverage tool | Complete |
 
@@ -62,6 +62,6 @@ A gap found in Project 1 becomes a risk in Project 2, is treated by a control in
 | `assets/` | Brand mark and the reusable Word template |
 | `tools/` | Python scripts that build and validate the deliverables |
 
-## Frameworks covered
+## Main frameworks covered
 
-ISO/IEC 27001:2022 with Amendment 1:2024, ISO/IEC 27005:2022, ISO 19011:2018, DORA, GDPR, PCI DSS v4.0.1, NIST CSF 2.0, SOC 2 Trust Services Criteria, MITRE ATT&CK, and NIS2 at scoping level. Standards are referenced by clause number, control ID and short name only; all descriptions are written in my own words.
+ISO/IEC 27001:2022 with Amendment 1:2024, ISO/IEC 27005:2022, ISO 19011:2018, GDPR, PCI DSS v4.0.1, NIST CSF 2.0, SOC 2 Trust Services Criteria, MITRE ATT&CK, and NIS2 at scoping level. Standards are referenced by clause number, control ID and short name only; all descriptions are written in my own words.

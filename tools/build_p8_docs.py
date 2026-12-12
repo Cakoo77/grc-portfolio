@@ -212,7 +212,7 @@ def main():
         keep.unlink(missing_ok=True)
     cov, controls, gaps, *_ = data
     T.make_cover_image(P8 / "cover.png", "Project 8: Unified control framework", "Unified Control Framework",
-                       "One control library mapped to ISO/IEC 27001, NIST CSF 2.0, SOC 2, GDPR, DORA and PCI DSS, with a Python coverage tool",
+                       "One control library mapped to six frameworks, including ISO/IEC 27001, NIST CSF 2.0 and SOC 2, with a Python coverage tool",
                        [(str(len(controls)), "common controls"), (str(len(cov)), "frameworks mapped"), (str(sum(c["scope"] for c in cov)), "requirements in scope"),
                         (str(sum(1 for g in gaps if g["kind"] == "Gap")), "gaps found")])
 

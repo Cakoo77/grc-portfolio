@@ -313,7 +313,7 @@ def main():
     for keep in (OUT / ".gitkeep", P6 / "previews/.gitkeep"):
         keep.unlink(missing_ok=True)
     T.make_cover_image(P6 / "cover.png", "Project 6: Third-party risk", "Third-Party Risk Management",
-                       "Supplier tiering, a 60-question due diligence set, three scored assessments and a DORA register view",
+                       "Supplier tiering, a 60-question due diligence set, three scored assessments and a register of ICT suppliers",
                        [("20", "suppliers tiered"), ("60", "original questions"), ("3", "assessments scored"), (str(len(D.FINDINGS)), "findings with remediation")])
     (P6 / "data").mkdir(exist_ok=True)
     (P6 / "data/third_party_risk.json").write_text(json.dumps(dict(as_of=D.AS_OF, scores=scores, inventory=inventory), indent=1, ensure_ascii=False, default=str), encoding="utf-8")

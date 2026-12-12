@@ -18,7 +18,7 @@ def main():
     draw.text((PAD, 218), "Threat-informed GRC", font=font(T.ARIAL_BOLD, 64), fill="white")
     draw.text((PAD, 300), "Would this control actually stop or detect a real attack?", font=font(T.ARIAL, 30), fill="#DCEBEE")
     x = PAD
-    for chip in ("ISO/IEC 27001:2022", "ISO/IEC 27005", "DORA", "GDPR", "PCI DSS v4.0.1", "NIST CSF 2.0", "MITRE ATT&CK"):
+    for chip in ("ISO/IEC 27001:2022", "ISO/IEC 27005", "GDPR", "PCI DSS v4.0.1", "NIST CSF 2.0", "MITRE ATT&CK"):
         width = draw.textlength(chip, font=font(T.ARIAL_BOLD, 22)) + 36
         draw.rounded_rectangle((x, 368, x + width, 412), radius=22, fill="#2B7385")
         draw.text((x + 18, 378), chip, font=font(T.ARIAL_BOLD, 22), fill="white")
