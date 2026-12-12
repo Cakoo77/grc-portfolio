@@ -1,0 +1,250 @@
+framework,requirement_id,group,topic,scope,note,controls,control_ids,state,readiness
+ISO,A.5.1,Organizational,Policies for information security,In scope,,1,GOV-01,Operating,1.0
+ISO,A.5.2,Organizational,Information security roles and responsibilities,In scope,,1,GOV-02,Operating,1.0
+ISO,A.5.3,Organizational,Segregation of duties,In scope,,1,GOV-05,In progress,0.5
+ISO,A.5.4,Organizational,Management responsibilities,In scope,,1,GOV-02,Operating,1.0
+ISO,A.5.5,Organizational,Contact with authorities,In scope,,2,GOV-07; INC-06,In progress,0.75
+ISO,A.5.6,Organizational,Contact with special interest groups,In scope,,1,GOV-07,Operating,1.0
+ISO,A.5.7,Organizational,Threat intelligence,In scope,,1,GOV-14,In progress,0.5
+ISO,A.5.8,Organizational,Information security in project management,In scope,,1,GOV-08,Operating,1.0
+ISO,A.5.9,Organizational,Inventory of information and other associated assets,In scope,,1,AST-01,Operating,1.0
+ISO,A.5.10,Organizational,Acceptable use of information and other associated assets,In scope,,1,HRS-06,Operating,1.0
+ISO,A.5.11,Organizational,Return of assets,In scope,,1,HRS-05,Operating,1.0
+ISO,A.5.12,Organizational,Classification of information,In scope,,1,AST-02,In progress,0.5
+ISO,A.5.13,Organizational,Labelling of information,In scope,,1,AST-02,In progress,0.5
+ISO,A.5.14,Organizational,Information transfer,In scope,,1,AST-03,In progress,0.5
+ISO,A.5.15,Organizational,Access control,In scope,,1,IAM-01,Operating,1.0
+ISO,A.5.16,Organizational,Identity management,In scope,,1,IAM-02,In progress,0.5
+ISO,A.5.17,Organizational,Authentication information,In scope,,1,IAM-04,In progress,0.5
+ISO,A.5.18,Organizational,Access rights,In scope,,2,IAM-05; IAM-06,Operating,1.0
+ISO,A.5.19,Organizational,Information security in supplier relationships,In scope,,3,TPR-01; TPR-02; TPR-05,In progress,0.5
+ISO,A.5.20,Organizational,Addressing information security within supplier agreements,In scope,,1,TPR-03,In progress,0.5
+ISO,A.5.21,Organizational,Managing information security in the ICT supply chain,In scope,,1,SDL-07,In progress,0.5
+ISO,A.5.22,Organizational,"Monitoring, review and change management of supplier services",In scope,,2,TPR-04; TPR-06,On paper only,0.0
+ISO,A.5.23,Organizational,Information security for use of cloud services,In scope,,1,NET-05,In progress,0.5
+ISO,A.5.24,Organizational,Information security incident management planning and preparation,In scope,,2,INC-01; INC-07,In progress,0.5
+ISO,A.5.25,Organizational,Assessment and decision on information security events,In scope,,1,INC-02,Operating,1.0
+ISO,A.5.26,Organizational,Response to information security incidents,In scope,,2,INC-03; INC-06,In progress,0.5
+ISO,A.5.27,Organizational,Learning from information security incidents,In scope,,1,INC-05,Operating,1.0
+ISO,A.5.28,Organizational,Collection of evidence,In scope,,1,INC-04,In progress,0.5
+ISO,A.5.29,Organizational,Information security during disruption,In scope,,1,BCM-02,On paper only,0.0
+ISO,A.5.30,Organizational,ICT readiness for business continuity,In scope,,3,BCM-01; BCM-02; BCM-05,In progress,0.3333
+ISO,A.5.31,Organizational,"Legal, statutory, regulatory and contractual requirements",In scope,,1,GOV-06,In progress,0.5
+ISO,A.5.32,Organizational,Intellectual property rights,In scope,,1,GOV-10,Operating,1.0
+ISO,A.5.33,Organizational,Protection of records,In scope,,1,GOV-11,Operating,1.0
+ISO,A.5.34,Organizational,Privacy and protection of PII,In scope,,1,AST-09,In progress,0.5
+ISO,A.5.35,Organizational,Independent review of information security,In scope,,1,GOV-13,On paper only,0.0
+ISO,A.5.36,Organizational,"Compliance with policies, rules and standards for information security",In scope,,1,GOV-12,In progress,0.5
+ISO,A.5.37,Organizational,Documented operating procedures,In scope,,1,GOV-09,In progress,0.5
+ISO,A.6.1,People,Screening,In scope,,1,HRS-01,Operating,1.0
+ISO,A.6.2,People,Terms and conditions of employment,In scope,,1,HRS-02,Operating,1.0
+ISO,A.6.3,People,"Information security awareness, education and training",In scope,,1,HRS-03,In progress,0.5
+ISO,A.6.4,People,Disciplinary process,In scope,,1,HRS-04,Operating,1.0
+ISO,A.6.5,People,Responsibilities after termination or change of employment,In scope,,1,HRS-05,Operating,1.0
+ISO,A.6.6,People,Confidentiality or non-disclosure agreements,In scope,,1,HRS-02,Operating,1.0
+ISO,A.6.7,People,Remote working,In scope,,1,HRS-08,Operating,1.0
+ISO,A.6.8,People,Information security event reporting,In scope,,1,HRS-07,Operating,1.0
+ISO,A.7.1,Physical,Physical security perimeters,In scope,,1,PHY-01,Operating,1.0
+ISO,A.7.2,Physical,Physical entry,In scope,,1,PHY-01,Operating,1.0
+ISO,A.7.3,Physical,"Securing offices, rooms and facilities",In scope,,1,PHY-02,Operating,1.0
+ISO,A.7.4,Physical,Physical security monitoring,In scope,,1,PHY-02,Operating,1.0
+ISO,A.7.5,Physical,Protecting against physical and environmental threats,In scope,,1,PHY-03,Operating,1.0
+ISO,A.7.6,Physical,Working in secure areas,Not applicable,Excluded in the Statement of Applicability.,0,,Out of scope,
+ISO,A.7.7,Physical,Clear desk and clear screen,In scope,,1,END-04,Operating,1.0
+ISO,A.7.8,Physical,Equipment siting and protection,In scope,,1,PHY-04,Operating,1.0
+ISO,A.7.9,Physical,Security of assets off-premises,In scope,,1,END-05,Operating,1.0
+ISO,A.7.10,Physical,Storage media,In scope,,1,AST-08,In progress,0.5
+ISO,A.7.11,Physical,Supporting utilities,In scope,,1,PHY-03,Operating,1.0
+ISO,A.7.12,Physical,Cabling security,In scope,,1,PHY-04,Operating,1.0
+ISO,A.7.13,Physical,Equipment maintenance,In scope,,1,PHY-04,Operating,1.0
+ISO,A.7.14,Physical,Secure disposal or re-use of equipment,In scope,,1,AST-08,In progress,0.5
+ISO,A.8.1,Technological,User endpoint devices,In scope,,1,END-01,Operating,1.0
+ISO,A.8.2,Technological,Privileged access rights,In scope,,2,IAM-07; LOG-04,In progress,0.5
+ISO,A.8.3,Technological,Information access restriction,In scope,,1,IAM-10,In progress,0.5
+ISO,A.8.4,Technological,Access to source code,In scope,,1,IAM-09,Operating,1.0
+ISO,A.8.5,Technological,Secure authentication,In scope,,1,IAM-03,Operating,1.0
+ISO,A.8.6,Technological,Capacity management,In scope,,1,NET-06,Operating,1.0
+ISO,A.8.7,Technological,Protection against malware,In scope,,1,END-02,Operating,1.0
+ISO,A.8.8,Technological,Management of technical vulnerabilities,In scope,,3,VUL-01; VUL-02; VUL-03,In progress,0.5
+ISO,A.8.9,Technological,Configuration management,In scope,,1,NET-04,In progress,0.5
+ISO,A.8.10,Technological,Information deletion,In scope,,1,AST-04,In progress,0.5
+ISO,A.8.11,Technological,Data masking,In scope,,1,AST-05,In progress,0.5
+ISO,A.8.12,Technological,Data leakage prevention,In scope,,1,AST-07,On paper only,0.0
+ISO,A.8.13,Technological,Information backup,In scope,,2,BCM-03; BCM-04,Operating,1.0
+ISO,A.8.14,Technological,Redundancy of information processing facilities,In scope,,1,NET-07,Operating,1.0
+ISO,A.8.15,Technological,Logging,In scope,,2,LOG-01; LOG-02,Operating,1.0
+ISO,A.8.16,Technological,Monitoring activities,In scope,,2,LOG-03; LOG-04,In progress,0.5
+ISO,A.8.17,Technological,Clock synchronization,In scope,,1,NET-08,Operating,1.0
+ISO,A.8.18,Technological,Use of privileged utility programs,In scope,,1,IAM-08,In progress,0.5
+ISO,A.8.19,Technological,Installation of software on operational systems,In scope,,1,NET-09,In progress,0.5
+ISO,A.8.20,Technological,Networks security,In scope,,1,NET-01,Operating,1.0
+ISO,A.8.21,Technological,Security of network services,In scope,,1,NET-03,Operating,1.0
+ISO,A.8.22,Technological,Segregation of networks,In scope,,1,NET-02,In progress,0.5
+ISO,A.8.23,Technological,Web filtering,In scope,,1,END-03,Operating,1.0
+ISO,A.8.24,Technological,Use of cryptography,In scope,,3,CRY-01; CRY-02; CRY-03,Operating,1.0
+ISO,A.8.25,Technological,Secure development life cycle,In scope,,1,SDL-01,In progress,0.5
+ISO,A.8.26,Technological,Application security requirements,In scope,,1,SDL-02,In progress,0.5
+ISO,A.8.27,Technological,Secure system architecture and engineering principles,In scope,,1,SDL-03,In progress,0.5
+ISO,A.8.28,Technological,Secure coding,In scope,,1,SDL-04,In progress,0.5
+ISO,A.8.29,Technological,Security testing in development and acceptance,In scope,,1,SDL-05,In progress,0.5
+ISO,A.8.30,Technological,Outsourced development,Not applicable,Excluded in the Statement of Applicability.,0,,Out of scope,
+ISO,A.8.31,Technological,"Separation of development, test and production environments",In scope,,1,NET-10,Operating,1.0
+ISO,A.8.32,Technological,Change management,In scope,,1,SDL-06,In progress,0.5
+ISO,A.8.33,Technological,Test information,In scope,,1,AST-06,In progress,0.5
+ISO,A.8.34,Technological,Protection of information systems during audit testing,In scope,,2,SDL-08; VUL-02,In progress,0.75
+NIST,GV.OC,Govern,Organizational Context,In scope,,5,GOV-06; GOV-07; GOV-10; AST-09; BCM-01,In progress,0.7
+NIST,GV.RM,Govern,Risk Management Strategy,In scope,,4,GOV-08; RSK-01; RSK-02; TPR-07,In progress,0.625
+NIST,GV.RR,Govern,"Roles, Responsibilities, and Authorities",In scope,,7,GOV-02; GOV-03; GOV-15; HRS-01; HRS-02; HRS-04; INC-01,In progress,0.7143
+NIST,GV.PO,Govern,Policy,In scope,,3,GOV-01; GOV-09; HRS-06,In progress,0.8333
+NIST,GV.OV,Govern,Oversight,In scope,,4,GOV-03; GOV-04; GOV-12; GOV-13,In progress,0.5
+NIST,GV.SC,Govern,Cybersecurity Supply Chain Risk Management,In scope,,10,GOV-16; NET-05; SDL-07; TPR-01; TPR-02; TPR-03; TPR-04; TPR-05; TPR-06; TPR-07,In progress,0.3
+NIST,ID.AM,Identify,Asset Management,In scope,,9,GOV-16; HRS-05; AST-01; AST-02; AST-04; AST-08; END-05; TPR-05; PHY-04,In progress,0.6667
+NIST,ID.RA,Identify,Risk Assessment,In scope,,11,GOV-08; GOV-14; RSK-01; RSK-02; SDL-02; SDL-05; SDL-07; VUL-01; VUL-02; VUL-04; BCM-01,In progress,0.5455
+NIST,ID.IM,Identify,Improvement,In scope,,10,GOV-04; GOV-12; GOV-13; SDL-08; VUL-02; VUL-04; INC-05; INC-07; BCM-04; BCM-05,In progress,0.6
+NIST,PR.AA,Protect,"Identity Management, Authentication, and Access Control",In scope,,16,GOV-05; HRS-05; HRS-08; IAM-01; IAM-02; IAM-03; IAM-04; IAM-05; IAM-06; IAM-07; IAM-08; IAM-09; IAM-10; LOG-04; PHY-01; PHY-02,In progress,0.7812
+NIST,PR.AT,Protect,Awareness and Training,In scope,,4,GOV-15; HRS-03; HRS-06; HRS-07,In progress,0.625
+NIST,PR.DS,Protect,Data Security,In scope,,19,GOV-11; AST-02; AST-03; AST-04; AST-05; AST-06; AST-07; AST-08; AST-09; IAM-04; IAM-10; CRY-01; CRY-02; CRY-03; END-01; END-04; END-05; LOG-02; BCM-03,In progress,0.7105
+NIST,PR.PS,Protect,Platform Security,In scope,,20,GOV-09; IAM-08; END-01; END-02; END-03; NET-04; NET-05; NET-08; NET-09; NET-10; SDL-01; SDL-02; SDL-03; SDL-04; SDL-05; SDL-06; VUL-01; VUL-03; LOG-01; LOG-02,In progress,0.675
+NIST,PR.IR,Protect,Technology Infrastructure Resilience,In scope,,9,HRS-08; NET-01; NET-02; NET-03; NET-06; NET-07; NET-10; SDL-03; PHY-03,In progress,0.8889
+NIST,DE.CM,Detect,Continuous Monitoring,In scope,,6,AST-07; END-02; LOG-01; LOG-03; LOG-04; PHY-02,In progress,0.6667
+NIST,DE.AE,Detect,Adverse Event Analysis,In scope,,2,LOG-03; INC-02,In progress,0.75
+NIST,RS.MA,Respond,Incident Management,In scope,,5,HRS-07; INC-01; INC-02; INC-03; INC-07,In progress,0.7
+NIST,RS.AN,Respond,Incident Analysis,In scope,,3,INC-03; INC-04; INC-05,In progress,0.6667
+NIST,RS.CO,Respond,Incident Response Reporting and Communication,In scope,,2,GOV-07; INC-06,In progress,0.75
+NIST,RS.MI,Respond,Incident Mitigation,In scope,,1,INC-03,In progress,0.5
+NIST,RC.RP,Recover,Incident Recovery Plan Execution,In scope,,4,BCM-02; BCM-03; BCM-04; BCM-05,In progress,0.625
+NIST,RC.CO,Recover,Incident Recovery Communication,In scope,,2,INC-06; BCM-02,In progress,0.25
+SOC2,CC1.1,CC1 Control environment,Integrity and ethical values,In scope,,2,HRS-02; HRS-06,Operating,1.0
+SOC2,CC1.2,CC1 Control environment,Board oversight,In scope,,1,GOV-03,In progress,0.5
+SOC2,CC1.3,CC1 Control environment,Structure and reporting lines,In scope,,1,GOV-02,Operating,1.0
+SOC2,CC1.4,CC1 Control environment,Competent people,In scope,,3,GOV-15; HRS-01; HRS-03,In progress,0.5
+SOC2,CC1.5,CC1 Control environment,Accountability,In scope,,2,GOV-02; HRS-04,Operating,1.0
+SOC2,CC2.1,CC2 Communication and information,Quality information,In scope,,1,GOV-04,Operating,1.0
+SOC2,CC2.2,CC2 Communication and information,Internal communication,In scope,,4,GOV-01; HRS-03; HRS-06; HRS-07,In progress,0.875
+SOC2,CC2.3,CC2 Communication and information,External communication,In scope,,3,GOV-07; INC-06; TPR-03,In progress,0.6667
+SOC2,CC3.1,CC3 Risk assessment,Clear objectives,In scope,,3,GOV-04; GOV-06; RSK-01,In progress,0.8333
+SOC2,CC3.2,CC3 Risk assessment,Risk identification and analysis,In scope,,2,GOV-14; RSK-01,In progress,0.75
+SOC2,CC3.3,CC3 Risk assessment,Fraud risk,In scope,,0,,Not covered,
+SOC2,CC3.4,CC3 Risk assessment,Assessing change,In scope,,2,GOV-08; SDL-02,In progress,0.75
+SOC2,CC4.1,CC4 Monitoring activities,Ongoing and separate evaluations,In scope,,7,GOV-12; GOV-13; IAM-06; VUL-02; VUL-04; LOG-04; TPR-04,In progress,0.3571
+SOC2,CC4.2,CC4 Monitoring activities,Reporting deficiencies,In scope,,2,GOV-03; GOV-12,In progress,0.5
+SOC2,CC5.1,CC5 Control activities,Selecting control activities,In scope,,2,GOV-05; RSK-02,In progress,0.5
+SOC2,CC5.2,CC5 Control activities,Technology general controls,In scope,,1,SDL-03,In progress,0.5
+SOC2,CC5.3,CC5 Control activities,Policies and procedures,In scope,,2,GOV-01; GOV-09,In progress,0.75
+SOC2,CC6.1,CC6 Logical and physical access,Logical access security,In scope,,13,AST-01; IAM-01; IAM-02; IAM-03; IAM-04; IAM-07; IAM-08; IAM-09; IAM-10; CRY-01; CRY-03; END-04; NET-02,In progress,0.7692
+SOC2,CC6.2,CC6 Logical and physical access,Registering and removing users,In scope,,3,HRS-05; IAM-02; IAM-05,In progress,0.8333
+SOC2,CC6.3,CC6 Logical and physical access,Role-based access and least privilege,In scope,,5,HRS-05; IAM-01; IAM-05; IAM-06; IAM-07,In progress,0.9
+SOC2,CC6.4,CC6 Logical and physical access,Physical access,In scope,,3,PHY-01; PHY-02; PHY-04,Operating,1.0
+SOC2,CC6.5,CC6 Logical and physical access,Disposal of assets and data,In scope,,2,AST-04; AST-08,In progress,0.5
+SOC2,CC6.6,CC6 Logical and physical access,Protection against outside threats,In scope,,4,IAM-03; NET-01; NET-02; NET-03,In progress,0.875
+SOC2,CC6.7,CC6 Logical and physical access,Data in transit and on devices,In scope,,6,HRS-08; AST-03; AST-07; CRY-02; END-01; END-05,In progress,0.75
+SOC2,CC6.8,CC6 Logical and physical access,Malicious software,In scope,,4,END-01; END-02; END-03; NET-09,In progress,0.875
+SOC2,CC7.1,CC7 System operations,Detecting vulnerabilities and configuration drift,In scope,,5,NET-04; SDL-05; VUL-01; VUL-02; VUL-03,In progress,0.5
+SOC2,CC7.2,CC7 System operations,Monitoring for anomalies,In scope,,5,NET-08; LOG-01; LOG-02; LOG-03; LOG-04,In progress,0.8
+SOC2,CC7.3,CC7 System operations,Evaluating security events,In scope,,4,HRS-07; LOG-03; INC-01; INC-02,In progress,0.75
+SOC2,CC7.4,CC7 System operations,Responding to incidents,In scope,,4,INC-01; INC-03; INC-04; INC-06,In progress,0.5
+SOC2,CC7.5,CC7 System operations,Recovering from incidents,In scope,,2,INC-05; INC-07,In progress,0.75
+SOC2,CC8.1,CC8 Change management,Managing change,In scope,,10,IAM-09; NET-04; NET-09; NET-10; SDL-01; SDL-02; SDL-03; SDL-04; SDL-05; SDL-06,In progress,0.6
+SOC2,CC9.1,CC9 Risk mitigation,Mitigating business disruption,In scope,,4,RSK-02; BCM-01; BCM-02; TPR-06,In progress,0.25
+SOC2,CC9.2,CC9 Risk mitigation,Vendor and partner risk,In scope,,7,NET-05; SDL-07; TPR-01; TPR-02; TPR-03; TPR-04; TPR-07,In progress,0.3571
+SOC2,A1.1,A1 Availability,Capacity,In scope,,1,NET-06,Operating,1.0
+SOC2,A1.2,A1 Availability,"Backup, recovery and environmental protection",In scope,,6,NET-03; NET-07; BCM-01; BCM-02; BCM-03; PHY-03,In progress,0.75
+SOC2,A1.3,A1 Availability,Recovery testing,In scope,,2,BCM-04; BCM-05,In progress,0.75
+SOC2,C1.1,C1 Confidentiality,Protecting confidential information,In scope,,8,GOV-11; HRS-02; AST-02; AST-05; AST-06; AST-09; IAM-10; CRY-01,In progress,0.6875
+SOC2,C1.2,C1 Confidentiality,Disposing of confidential information,In scope,,2,AST-04; AST-08,In progress,0.5
+GDPR,32(1)(a),Article 32,Pseudonymization and encryption,In scope,,6,AST-05; AST-06; CRY-01; CRY-02; CRY-03; END-01,In progress,0.8333
+GDPR,32(1)(b),Article 32,"Ongoing confidentiality, integrity, availability and resilience",In scope,,28,GOV-11; HRS-08; AST-03; AST-04; AST-07; AST-08; AST-09; IAM-01; IAM-02; IAM-03; IAM-04; IAM-07; IAM-10; END-02; END-04; NET-01; NET-02; NET-04; NET-05; NET-06; NET-07; NET-10; SDL-02; SDL-06; VUL-03; LOG-01; LOG-03; PHY-01,In progress,0.6964
+GDPR,32(1)(c),Article 32,Timely restoration after an incident,In scope,,6,NET-07; INC-03; BCM-01; BCM-02; BCM-03; BCM-04,In progress,0.6667
+GDPR,32(1)(d),Article 32,Regular testing and evaluation of the measures,In scope,,14,GOV-04; GOV-12; GOV-13; IAM-06; SDL-05; VUL-01; VUL-02; VUL-04; LOG-04; INC-05; INC-07; BCM-04; BCM-05; TPR-04,In progress,0.5357
+GDPR,32(2),Article 32,Risk considered when setting the level of security,In scope,,4,RSK-01; RSK-02; AST-01; AST-09,In progress,0.75
+GDPR,32(4),Article 32,People act only on the controller's instructions,In scope,,5,HRS-02; HRS-03; HRS-06; IAM-01; IAM-05,In progress,0.9
+DORA,Art. 5,ICT risk management,Governance and organisation,In scope,,4,GOV-02; GOV-03; GOV-06; GOV-15,In progress,0.5
+DORA,Art. 6,ICT risk management,ICT risk management framework,In scope,,5,GOV-04; GOV-12; GOV-13; RSK-01; RSK-02,In progress,0.6
+DORA,Art. 7,ICT risk management,"ICT systems, protocols and tools",In scope,,3,NET-06; NET-07; SDL-03,In progress,0.8333
+DORA,Art. 8,ICT risk management,Identification,In scope,,4,GOV-08; RSK-01; AST-01; AST-02,In progress,0.875
+DORA,Art. 9,ICT risk management,Protection and prevention,In scope,,33,GOV-05; GOV-09; HRS-05; HRS-08; AST-03; AST-05; AST-07; IAM-01; IAM-02; IAM-03; IAM-04; IAM-05; IAM-06; IAM-07; IAM-08; IAM-09; IAM-10; CRY-01; CRY-02; CRY-03; END-01; END-02; END-03; NET-01; NET-02; NET-03; NET-04; NET-05; NET-09; NET-10; SDL-01; SDL-06; VUL-03,In progress,0.7273
+DORA,Art. 10,ICT risk management,Detection,In scope,,5,END-02; LOG-01; LOG-02; LOG-03; LOG-04,In progress,0.8
+DORA,Art. 11,ICT risk management,Response and recovery,In scope,,6,NET-07; INC-03; INC-07; BCM-01; BCM-02; BCM-05,In progress,0.5
+DORA,Art. 12,ICT risk management,"Backup, restoration and recovery",In scope,,2,BCM-03; BCM-04,Operating,1.0
+DORA,Art. 13,ICT risk management,Learning and evolving,In scope,,5,GOV-12; GOV-14; GOV-15; HRS-03; INC-05,In progress,0.5
+DORA,Art. 14,ICT risk management,Communication,In scope,,2,INC-06; BCM-02,In progress,0.25
+DORA,Art. 15,ICT risk management,Further harmonisation (technical standards),Not applicable,"A mandate for technical standards, not a duty on Orvanta. The standards themselves still need mapping.",0,,Out of scope,
+DORA,Art. 16,ICT risk management,Simplified ICT risk management framework,To confirm,Applies only to certain small entities. Legal confirmation needed that Orvanta is outside it.,0,,Scope to confirm,
+DORA,Art. 17,Incident management,ICT-related incident management process,In scope,,6,HRS-07; INC-01; INC-02; INC-03; INC-04; INC-05,In progress,0.75
+DORA,Art. 18,Incident management,Classification of incidents and cyber threats,In scope,,1,INC-02,Operating,1.0
+DORA,Art. 19,Incident management,Reporting of major incidents,In scope,,1,INC-06,In progress,0.5
+DORA,Art. 20,Incident management,Harmonisation of reporting content and templates,Not applicable,A mandate for technical standards.,0,,Out of scope,
+DORA,Art. 21,Incident management,Centralisation of incident reporting,Not applicable,Addressed to the supervisory authorities.,0,,Out of scope,
+DORA,Art. 22,Incident management,Supervisory feedback,Not applicable,Addressed to the supervisory authorities.,0,,Out of scope,
+DORA,Art. 23,Incident management,Payment-related operational or security incidents,To confirm,Relevant to payment institutions. Scope and effect need legal confirmation.,0,,Scope to confirm,
+DORA,Art. 24,Resilience testing,General requirements for resilience testing,In scope,,3,SDL-08; VUL-02; VUL-04,In progress,0.5
+DORA,Art. 25,Resilience testing,Testing of ICT tools and systems,In scope,,4,SDL-05; VUL-01; VUL-02; VUL-04,In progress,0.375
+DORA,Art. 26,Resilience testing,Advanced testing based on TLPT,To confirm,Applies only if the authority identifies Orvanta for threat-led testing.,0,,Scope to confirm,
+DORA,Art. 27,Resilience testing,Requirements for TLPT testers,To confirm,Follows Art. 26.,0,,Scope to confirm,
+DORA,Art. 28,ICT third-party risk,General principles,In scope,,6,NET-05; TPR-01; TPR-02; TPR-04; TPR-05; TPR-06,In progress,0.3333
+DORA,Art. 29,ICT third-party risk,Assessment of ICT concentration risk,In scope,,1,TPR-07,On paper only,0.0
+DORA,Art. 30,ICT third-party risk,Key contractual provisions,In scope,,1,TPR-03,In progress,0.5
+DORA,Art. 45,Information sharing,Information-sharing arrangements,In scope,Voluntary. Orvanta joined a sharing group in March 2027.,1,GOV-07,Operating,1.0
+PCI,1.1,1 Network security controls,Network security processes,In scope,,1,NET-01,Operating,1.0
+PCI,1.2,1 Network security controls,Configuring network security controls,In scope,,1,NET-01,Operating,1.0
+PCI,1.3,1 Network security controls,Restricting access to the card environment,In scope,,1,NET-02,In progress,0.5
+PCI,1.4,1 Network security controls,Trusted and untrusted network boundaries,In scope,,1,NET-01,Operating,1.0
+PCI,1.5,1 Network security controls,Devices that connect to both,In scope,,1,END-01,Operating,1.0
+PCI,2.1,2 Secure configurations,Secure configuration processes,In scope,,1,NET-04,In progress,0.5
+PCI,2.2,2 Secure configurations,Secure configuration of components,In scope,,1,NET-04,In progress,0.5
+PCI,2.3,2 Secure configurations,Wireless environments,To confirm,Office wireless is expected to be outside the card environment. Confirm with the assessor.,0,,Scope to confirm,
+PCI,3.1,3 Stored account data,Account data storage processes,In scope,Shared with Tessarin. Orvanta's part is card data that reaches support tickets.,1,GOV-11,Operating,1.0
+PCI,3.2,3 Stored account data,Keeping stored account data to a minimum,In scope,Shared with Tessarin. Orvanta's part is card data that reaches support tickets.,1,AST-04,In progress,0.5
+PCI,3.3,3 Stored account data,Sensitive authentication data,Processor,Tessarin authorizes transactions and holds the vault. Orvanta must confirm it never receives this data.,0,,Out of scope,
+PCI,3.4,3 Stored account data,Display and copying of card numbers,In scope,Shared with Tessarin. Card numbers have appeared in tickets and must be redacted.,1,AST-05,In progress,0.5
+PCI,3.5,3 Stored account data,Protecting stored card numbers,Processor,"Card numbers are stored in the Tessarin vault, not in Orvanta systems.",0,,Out of scope,
+PCI,3.6,3 Stored account data,Protecting cryptographic keys,Processor,Keys for stored card data are held by Tessarin.,0,,Out of scope,
+PCI,3.7,3 Stored account data,Key lifecycle procedures,Processor,Key lifecycle for stored card data is run by Tessarin.,0,,Out of scope,
+PCI,4.1,4 Transmission encryption,Transmission security processes,In scope,,1,CRY-02,Operating,1.0
+PCI,4.2,4 Transmission encryption,Protecting card numbers in transit,In scope,,2,AST-03; CRY-02,In progress,0.75
+PCI,5.1,5 Malware protection,Anti-malware processes,In scope,,1,END-02,Operating,1.0
+PCI,5.2,5 Malware protection,Preventing and detecting malware,In scope,,1,END-02,Operating,1.0
+PCI,5.3,5 Malware protection,Anti-malware kept active and monitored,In scope,,1,END-02,Operating,1.0
+PCI,5.4,5 Malware protection,Anti-phishing measures,In scope,,1,END-03,Operating,1.0
+PCI,6.1,6 Secure systems and software,Secure development processes,In scope,,1,SDL-01,In progress,0.5
+PCI,6.2,6 Secure systems and software,Secure development of custom software,In scope,,4,HRS-03; SDL-01; SDL-04; SDL-05,In progress,0.5
+PCI,6.3,6 Secure systems and software,Identifying and fixing vulnerabilities,In scope,,4,GOV-14; SDL-07; VUL-01; VUL-03,In progress,0.5
+PCI,6.4,6 Secure systems and software,Protecting public-facing web applications,In scope,,1,NET-03,Operating,1.0
+PCI,6.5,6 Secure systems and software,Managing change,In scope,,5,GOV-05; AST-06; NET-09; NET-10; SDL-06,In progress,0.6
+PCI,7.1,7 Access by business need,Access control processes,In scope,,1,IAM-01,Operating,1.0
+PCI,7.2,7 Access by business need,Assigning access appropriately,In scope,,5,IAM-01; IAM-05; IAM-06; IAM-07; IAM-09,In progress,0.9
+PCI,7.3,7 Access by business need,Access control systems,In scope,,2,IAM-08; IAM-10,In progress,0.5
+PCI,8.1,8 Identification and authentication,Identification and authentication processes,In scope,,1,IAM-02,In progress,0.5
+PCI,8.2,8 Identification and authentication,Managing user identities,In scope,,2,HRS-05; IAM-02,In progress,0.75
+PCI,8.3,8 Identification and authentication,Strong authentication,In scope,,2,IAM-03; IAM-04,In progress,0.75
+PCI,8.4,8 Identification and authentication,Multi-factor authentication,In scope,,1,IAM-03,Operating,1.0
+PCI,8.5,8 Identification and authentication,Configuring multi-factor authentication,In scope,,1,IAM-03,Operating,1.0
+PCI,8.6,8 Identification and authentication,Application and system accounts,In scope,,1,IAM-04,In progress,0.5
+PCI,9.1,9 Physical access,Physical security processes,In scope,,1,PHY-01,Operating,1.0
+PCI,9.2,9 Physical access,Physical access controls,In scope,,2,PHY-01; PHY-02,Operating,1.0
+PCI,9.3,9 Physical access,Access for staff and visitors,In scope,,1,PHY-01,Operating,1.0
+PCI,9.4,9 Physical access,Media storage and handling,In scope,,2,AST-02; AST-08,In progress,0.5
+PCI,9.5,9 Physical access,Point-of-interaction devices,Not applicable,Orvanta has no point-of-interaction devices.,0,,Out of scope,
+PCI,10.1,10 Logging and monitoring,Logging processes,In scope,,1,LOG-01,Operating,1.0
+PCI,10.2,10 Logging and monitoring,Generating audit logs,In scope,,1,LOG-01,Operating,1.0
+PCI,10.3,10 Logging and monitoring,Protecting audit logs,In scope,,1,LOG-02,Operating,1.0
+PCI,10.4,10 Logging and monitoring,Reviewing audit logs,In scope,,2,LOG-03; LOG-04,In progress,0.5
+PCI,10.5,10 Logging and monitoring,Retaining audit logs,In scope,,1,LOG-02,Operating,1.0
+PCI,10.6,10 Logging and monitoring,Time synchronization,In scope,,1,NET-08,Operating,1.0
+PCI,10.7,10 Logging and monitoring,Detecting failures of security controls,In scope,,1,LOG-03,In progress,0.5
+PCI,11.1,11 Security testing,Security testing processes,In scope,,2,VUL-02; VUL-04,In progress,0.25
+PCI,11.2,11 Security testing,Wireless access point detection,To confirm,Follows the wireless scope decision.,0,,Scope to confirm,
+PCI,11.3,11 Security testing,Vulnerability scanning,In scope,,1,VUL-01,In progress,0.5
+PCI,11.4,11 Security testing,Penetration and segmentation testing,In scope,,2,SDL-08; VUL-02,In progress,0.75
+PCI,11.5,11 Security testing,Intrusion and file change detection,In scope,,1,LOG-03,In progress,0.5
+PCI,11.6,11 Security testing,Payment page change detection,To confirm,Depends on whether Orvanta serves any payment page that takes card data.,0,,Scope to confirm,
+PCI,12.1,12 Policies and programs,Information security policy,In scope,,1,GOV-01,Operating,1.0
+PCI,12.2,12 Policies and programs,Acceptable use,In scope,,1,HRS-06,Operating,1.0
+PCI,12.3,12 Policies and programs,Targeted risk analysis,In scope,,2,RSK-01; RSK-02,In progress,0.75
+PCI,12.4,12 Policies and programs,Responsibility for compliance,In scope,,1,GOV-03,In progress,0.5
+PCI,12.5,12 Policies and programs,Scope and inventory,In scope,,1,GOV-16,On paper only,0.0
+PCI,12.6,12 Policies and programs,Security awareness,In scope,,1,HRS-03,In progress,0.5
+PCI,12.7,12 Policies and programs,Personnel screening,In scope,,1,HRS-01,Operating,1.0
+PCI,12.8,12 Policies and programs,Managing service providers,In scope,,4,TPR-01; TPR-02; TPR-03; TPR-04,In progress,0.375
+PCI,12.9,12 Policies and programs,Service provider acknowledgments,In scope,,2,GOV-16; TPR-03,In progress,0.25
+PCI,12.10,12 Policies and programs,Incident response,In scope,,8,HRS-07; INC-01; INC-02; INC-03; INC-04; INC-05; INC-06; INC-07,In progress,0.6875

@@ -1,0 +1,103 @@
+control_id,name,domain,status,frameworks,framework_list,requirements
+GOV-01,Security policy set,Governance and compliance,Implemented,4,ISO; NIST; SOC2; PCI,5
+GOV-02,Roles and control ownership,Governance and compliance,Implemented,4,ISO; NIST; SOC2; DORA,6
+GOV-03,Management oversight,Governance and compliance,Partially implemented,4,NIST; SOC2; DORA; PCI,6
+GOV-04,Objectives and measures,Governance and compliance,Implemented,4,NIST; SOC2; GDPR; DORA,6
+GOV-05,Segregation of duties,Governance and compliance,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,5
+GOV-06,Legal and regulatory register,Governance and compliance,Partially implemented,4,ISO; NIST; SOC2; DORA,4
+GOV-07,Contact with authorities and peers,Governance and compliance,Implemented,4,ISO; NIST; SOC2; DORA,6
+GOV-08,Security in projects,Governance and compliance,Implemented,4,ISO; NIST; SOC2; DORA,5
+GOV-09,Documented operating procedures,Governance and compliance,Partially implemented,4,ISO; NIST; SOC2; DORA,5
+GOV-10,Intellectual property and licensing,Governance and compliance,Implemented,2,ISO; NIST,2
+GOV-11,Records protection and retention,Governance and compliance,Implemented,5,ISO; NIST; SOC2; GDPR; PCI,5
+GOV-12,Control testing program,Governance and compliance,Partially implemented,5,ISO; NIST; SOC2; GDPR; DORA,8
+GOV-13,Internal audit,Governance and compliance,Planned,5,ISO; NIST; SOC2; GDPR; DORA,6
+GOV-14,Threat intelligence,Governance and compliance,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,5
+GOV-15,Security training for the Management Board,Governance and compliance,Planned,3,NIST; SOC2; DORA,5
+GOV-16,Card data scope and responsibility matrix,Governance and compliance,Planned,2,NIST; PCI,4
+RSK-01,Risk assessment,Risk management,Implemented,5,NIST; SOC2; GDPR; DORA; PCI,8
+RSK-02,Risk treatment and acceptance,Risk management,Partially implemented,5,NIST; SOC2; GDPR; DORA; PCI,7
+HRS-01,Screening,People,Implemented,4,ISO; NIST; SOC2; PCI,4
+HRS-02,Employment terms and confidentiality,People,Implemented,4,ISO; NIST; SOC2; GDPR,6
+HRS-03,Awareness and role-based training,People,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+HRS-04,Disciplinary process,People,Implemented,3,ISO; NIST; SOC2,3
+HRS-05,Leaver and mover process,People,Implemented,5,ISO; NIST; SOC2; DORA; PCI,8
+HRS-06,Acceptable use,People,Implemented,5,ISO; NIST; SOC2; GDPR; PCI,7
+HRS-07,Reporting of security events,People,Implemented,5,ISO; NIST; SOC2; DORA; PCI,7
+HRS-08,Remote working,People,Implemented,5,ISO; NIST; SOC2; GDPR; DORA,6
+AST-01,Asset inventory and ownership,Assets and data,Implemented,5,ISO; NIST; SOC2; GDPR; DORA,5
+AST-02,Classification and labelling,Assets and data,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,7
+AST-03,Information transfer,Assets and data,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,6
+AST-04,Retention and deletion,Assets and data,Partially implemented,5,ISO; NIST; SOC2; GDPR; PCI,7
+AST-05,Masking and redaction,Assets and data,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,6
+AST-06,Test data protection,Assets and data,Partially implemented,5,ISO; NIST; SOC2; GDPR; PCI,5
+AST-07,Data leakage prevention,Assets and data,Planned,5,ISO; NIST; SOC2; GDPR; DORA,6
+AST-08,Media handling and disposal,Assets and data,Partially implemented,5,ISO; NIST; SOC2; GDPR; PCI,8
+AST-09,Personal data protection,Assets and data,Partially implemented,4,ISO; NIST; SOC2; GDPR,6
+IAM-01,Access control policy and least privilege,Identity and access,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,9
+IAM-02,Unique identities,Identity and access,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+IAM-03,Single sign-on and multi-factor authentication,Identity and access,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,9
+IAM-04,Secrets and credential management,Identity and access,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+IAM-05,Access provisioning by request,Identity and access,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,7
+IAM-06,Periodic access review,Identity and access,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,7
+IAM-07,Just-in-time privileged access,Identity and access,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,7
+IAM-08,Privileged utilities and break-glass,Identity and access,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,6
+IAM-09,Access to source code,Identity and access,Implemented,5,ISO; NIST; SOC2; DORA; PCI,6
+IAM-10,Access enforcement in systems,Identity and access,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+CRY-01,Encryption at rest,Cryptography,Implemented,5,ISO; NIST; SOC2; GDPR; DORA,6
+CRY-02,Encryption in transit,Cryptography,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,7
+CRY-03,Key management,Cryptography,Implemented,5,ISO; NIST; SOC2; GDPR; DORA,5
+END-01,Managed and hardened laptops,Endpoints,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+END-02,Malware protection,Endpoints,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,10
+END-03,Web and phishing protection,Endpoints,Implemented,5,ISO; NIST; SOC2; DORA; PCI,5
+END-04,Clear desk and screen lock,Endpoints,Implemented,4,ISO; NIST; SOC2; GDPR,4
+END-05,Protection of equipment off site,Endpoints,Implemented,3,ISO; NIST; SOC2,4
+NET-01,Network security controls,Network and cloud platform,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+NET-02,Network segregation,Network and cloud platform,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,7
+NET-03,Protection of public services,Network and cloud platform,Implemented,5,ISO; NIST; SOC2; DORA; PCI,6
+NET-04,Secure configuration baseline,Network and cloud platform,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+NET-05,Cloud service security,Network and cloud platform,Partially implemented,5,ISO; NIST; SOC2; GDPR; DORA,7
+NET-06,Capacity management,Network and cloud platform,Implemented,5,ISO; NIST; SOC2; GDPR; DORA,5
+NET-07,Redundancy across zones,Network and cloud platform,Implemented,5,ISO; NIST; SOC2; GDPR; DORA,7
+NET-08,Time synchronization,Network and cloud platform,Implemented,4,ISO; NIST; SOC2; PCI,4
+NET-09,Controlled software on production,Network and cloud platform,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,6
+NET-10,Separation of environments,Network and cloud platform,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,7
+SDL-01,Secure development lifecycle,Secure development and change,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,6
+SDL-02,Security requirements,Secure development and change,Partially implemented,4,ISO; NIST; SOC2; GDPR,6
+SDL-03,Secure architecture principles,Secure development and change,Partially implemented,4,ISO; NIST; SOC2; DORA,6
+SDL-04,Secure coding and review,Secure development and change,Partially implemented,4,ISO; NIST; SOC2; PCI,4
+SDL-05,Security testing before release,Secure development and change,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+SDL-06,Change management,Secure development and change,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,6
+SDL-07,Software supply chain,Secure development and change,Partially implemented,4,ISO; NIST; SOC2; PCI,5
+SDL-08,Safe conduct of audits and tests,Secure development and change,Implemented,4,ISO; NIST; DORA; PCI,4
+VUL-01,Vulnerability scanning and remediation,Vulnerability and testing,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+VUL-02,Penetration testing,Vulnerability and testing,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,11
+VUL-03,Patch management,Vulnerability and testing,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,6
+VUL-04,Resilience testing program,Vulnerability and testing,Planned,5,NIST; SOC2; GDPR; DORA; PCI,7
+LOG-01,Central audit logging,Logging and monitoring,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+LOG-02,Log protection and retention,Logging and monitoring,Implemented,5,ISO; NIST; SOC2; DORA; PCI,7
+LOG-03,Detection and alert triage,Logging and monitoring,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,10
+LOG-04,Review of privileged activity,Logging and monitoring,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,9
+INC-01,"Incident plan, roles and playbooks",Incident management,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,7
+INC-02,Event triage and severity,Incident management,Implemented,5,ISO; NIST; SOC2; DORA; PCI,7
+INC-03,Response and containment,Incident management,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,9
+INC-04,Evidence collection,Incident management,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,5
+INC-05,Post-incident review,Incident management,Implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,8
+INC-06,Regulatory and customer notification,Incident management,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,9
+INC-07,Incident exercises,Incident management,Partially implemented,6,ISO; NIST; SOC2; GDPR; DORA; PCI,7
+BCM-01,Business impact analysis,Continuity and backup,Partially implemented,5,ISO; NIST; SOC2; GDPR; DORA,7
+BCM-02,Continuity plan and crisis team,Continuity and backup,Planned,5,ISO; NIST; SOC2; GDPR; DORA,9
+BCM-03,Isolated and immutable backup,Continuity and backup,Implemented,5,ISO; NIST; SOC2; GDPR; DORA,6
+BCM-04,Restore testing,Continuity and backup,Implemented,5,ISO; NIST; SOC2; GDPR; DORA,7
+BCM-05,Continuity exercise,Continuity and backup,Partially implemented,5,ISO; NIST; SOC2; GDPR; DORA,6
+TPR-01,Supplier inventory and tiering,Third parties,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,5
+TPR-02,Due diligence before onboarding,Third parties,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,5
+TPR-03,Security terms in contracts,Third parties,Partially implemented,5,ISO; NIST; SOC2; DORA; PCI,7
+TPR-04,Supplier monitoring and review,Third parties,Planned,6,ISO; NIST; SOC2; GDPR; DORA; PCI,7
+TPR-05,Register of ICT third-party arrangements,Third parties,Partially implemented,3,ISO; NIST; DORA,4
+TPR-06,Exit plans for critical suppliers,Third parties,Planned,4,ISO; NIST; SOC2; DORA,4
+TPR-07,ICT concentration risk assessment,Third parties,Planned,3,NIST; SOC2; DORA,4
+PHY-01,Office perimeter and entry,Physical security,Implemented,5,ISO; NIST; SOC2; GDPR; PCI,8
+PHY-02,Securing rooms and monitoring,Physical security,Implemented,4,ISO; NIST; SOC2; PCI,6
+PHY-03,Environmental protection and utilities,Physical security,Implemented,3,ISO; NIST; SOC2,4
+PHY-04,"Equipment siting, cabling and maintenance",Physical security,Implemented,3,ISO; NIST; SOC2,5

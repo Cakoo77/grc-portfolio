@@ -1,0 +1,35 @@
+evidence_id,name,system,owner_role
+EV-01,Approved policy set with version history,"Confluence, ISMS space",R-CISO
+EV-02,"ISMS Manual, RACI and control owner list","Confluence, ISMS space",R-CISO
+EV-03,"Okta application, MFA and device trust reports",Okta admin console,R-ITOPS
+EV-04,Okta and AWS administrator role reports,"Okta, AWS IAM",R-HSRE
+EV-05,Just-in-time access request and session logs,AWS IAM Identity Center,R-HSRE
+EV-06,"Joiner, mover and leaver tickets with timestamps",Jira,R-ITOPS
+EV-07,Quarterly access review records,Jira,R-ITOPS
+EV-08,"Jamf compliance report: enrollment, encryption, lock, USB, DNS filter",Jamf,R-ITOPS
+EV-09,EDR coverage and alert report,EDR console,R-SECENG
+EV-10,Asset register and device lifecycle records,Asset register,R-ITOPS
+EV-11,"Branch protection, scanning and SBOM settings",GitHub,R-CTO
+EV-12,"Deployment log, change approvals and security gate records","GitHub Actions, Jira",R-CTO
+EV-13,"Terraform repository, architecture standards and runbooks","GitHub, Confluence",R-HSRE
+EV-14,Vulnerability dashboard and remediation tickets,"Jira, cloud scanning",R-SECENG
+EV-15,Penetration test report and test scoping records,"Confluence, restricted",R-CISO
+EV-16,Backup configuration and restore test records,"AWS Backup, Confluence",R-HSRE
+EV-17,Organization trail and log account configuration,AWS log account,R-HSRE
+EV-18,"SIEM source inventory, detection rules and triage log",SIEM,R-SECENG
+EV-19,"Incident plan, playbooks, severity matrix and incident records","Confluence, Jira security project",R-CISO
+EV-20,Third-party risk register and supplier assessments,Third-party risk register,R-HCOMP
+EV-21,"Supplier contracts, NDAs and contract checklist",Contract repository,R-GC
+EV-22,"Training, acknowledgment and phishing simulation records",Training platform,R-HPEOPLE
+EV-23,"Screening, contract and disciplinary records",Personio,R-HPEOPLE
+EV-24,Legal register and authority contact list,"Confluence, compliance space",R-HCOMP
+EV-25,Record of processing and transfer impact assessment,"Confluence, privacy space",R-DPO
+EV-26,Key inventory and secrets configuration,"AWS KMS, Secrets Manager",R-HSRE
+EV-27,Office walkthrough records and visitor logs,Confluence,R-COO
+EV-28,AWS assurance reports and yearly review note,"Confluence, restricted",R-CISO
+EV-29,"Risk register, treatment plan and acceptance records",Risk workbook (ORV-RISK-002),R-RISK
+EV-30,"ISMS steering minutes, KPI dashboard and control test calendar","Confluence, ISMS space",R-CISO
+EV-31,"Classification scheme, labels and retention schedule","Confluence, Google Workspace",R-CISO
+EV-32,Business Impact Analysis and continuity plan,Confluence,R-COO
+EV-33,"Ticket redaction settings, monthly search results and masking configuration","Zendesk, Metabase",R-SUPMGR
+EV-34,Threat intelligence review notes and sharing group membership,"Confluence, security space",R-CISO

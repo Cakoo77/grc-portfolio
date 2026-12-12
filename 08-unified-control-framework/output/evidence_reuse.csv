@@ -1,0 +1,35 @@
+evidence_id,name,controls,frameworks,requirements,ISO,NIST,SOC2,GDPR,DORA,PCI
+EV-13,"Terraform repository, architecture standards and runbooks",10,6,37,10,4,9,2,4,8
+EV-19,"Incident plan, playbooks, severity matrix and incident records",8,6,30,7,9,5,2,6,1
+EV-03,"Okta application, MFA and device trust reports",5,6,27,5,4,5,3,1,9
+EV-05,Just-in-time access request and session logs,5,6,24,5,5,6,2,2,4
+EV-08,"Jamf compliance report: enrollment, encryption, lock, USB, DNS filter",6,6,23,7,5,5,2,1,3
+EV-11,"Branch protection, scanning and SBOM settings",5,6,21,5,6,3,1,1,5
+EV-30,"ISMS steering minutes, KPI dashboard and control test calendar",5,6,20,3,5,6,1,4,1
+EV-12,"Deployment log, change approvals and security gate records",5,6,19,5,4,4,1,2,3
+EV-15,Penetration test report and test scoping records,5,6,19,3,3,3,2,3,5
+EV-23,"Screening, contract and disciplinary records",4,6,19,6,3,6,1,1,2
+EV-04,Okta and AWS administrator role reports,3,6,18,3,2,5,2,2,4
+EV-17,Organization trail and log account configuration,4,6,18,3,4,2,1,2,6
+EV-18,"SIEM source inventory, detection rules and triage log",3,6,18,3,4,4,2,2,3
+EV-22,"Training, acknowledgment and phishing simulation records",3,6,18,4,3,5,1,2,3
+EV-16,Backup configuration and restore test records,5,5,17,3,6,3,2,3,0
+EV-10,Asset register and device lifecycle records,3,6,16,6,2,4,2,1,1
+EV-14,Vulnerability dashboard and remediation tickets,3,6,16,2,3,2,2,3,4
+EV-24,Legal register and authority contact list,3,5,15,4,3,3,0,4,1
+EV-27,Office walkthrough records and visitor logs,3,5,15,7,3,1,1,0,3
+EV-26,Key inventory and secrets configuration,4,6,14,2,2,3,2,1,4
+EV-31,"Classification scheme, labels and retention schedule",3,6,14,4,2,3,1,1,3
+EV-32,Business Impact Analysis and continuity plan,3,5,14,2,5,3,2,2,0
+EV-33,"Ticket redaction settings, monthly search results and masking configuration",3,6,14,3,2,3,2,1,3
+EV-06,"Joiner, mover and leaver tickets with timestamps",3,6,13,3,2,3,2,1,2
+EV-07,Quarterly access review records,3,6,13,2,1,4,3,1,2
+EV-20,Third-party risk register and supplier assessments,6,6,13,3,3,3,1,1,2
+EV-21,"Supplier contracts, NDAs and contract checklist",2,6,13,3,2,4,1,1,2
+EV-29,"Risk register, treatment plan and acceptance records",3,6,13,1,2,4,1,3,2
+EV-34,Threat intelligence review notes and sharing group membership,2,5,11,3,3,2,0,2,1
+EV-01,Approved policy set with version history,2,5,10,2,2,3,1,0,2
+EV-09,EDR coverage and alert report,1,6,10,1,2,1,1,2,3
+EV-25,Record of processing and transfer impact assessment,2,6,10,2,2,2,2,1,1
+EV-02,"ISMS Manual, RACI and control owner list",1,4,6,2,1,2,0,1,0
+EV-28,AWS assurance reports and yearly review note,1,3,4,2,1,1,0,0,0

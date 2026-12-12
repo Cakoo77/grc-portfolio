@@ -1,0 +1,8 @@
+framework,requirement_id,group,topic,scope,note,controls,control_ids,state,readiness
+ISO,A.5.22,Organizational,"Monitoring, review and change management of supplier services",In scope,,2,TPR-04; TPR-06,On paper only,0.0
+ISO,A.5.29,Organizational,Information security during disruption,In scope,,1,BCM-02,On paper only,0.0
+ISO,A.5.35,Organizational,Independent review of information security,In scope,,1,GOV-13,On paper only,0.0
+ISO,A.8.12,Technological,Data leakage prevention,In scope,,1,AST-07,On paper only,0.0
+SOC2,CC3.3,CC3 Risk assessment,Fraud risk,In scope,,0,,Not covered,
+DORA,Art. 29,ICT third-party risk,Assessment of ICT concentration risk,In scope,,1,TPR-07,On paper only,0.0
+PCI,12.5,12 Policies and programs,Scope and inventory,In scope,,1,GOV-16,On paper only,0.0
